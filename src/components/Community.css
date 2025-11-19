@@ -1,0 +1,81 @@
+.community {
+    padding: var(--spacing-xl) 0;
+    background-color: var(--color-bg);
+}
+
+.testimonials-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: var(--spacing-lg);
+    margin-bottom: var(--spacing-xl);
+}
+
+.testimonial-card {
+    background: var(--color-surface);
+    padding: var(--spacing-lg);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+    border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.testimonial-header {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-md);
+    margin-bottom: var(--spacing-md);
+}
+
+.avatar-img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+    background: #eee;
+}
+
+.testimonial-header strong {
+    display: block;
+    color: var(--color-text-main);
+}
+
+.testimonial-header span {
+    font-size: 0.85rem;
+    color: var(--color-primary);
+    font-weight: 500;
+}
+
+.testimonial-card p {
+    color: var(--color-text-muted);
+    font-style: italic;
+    line-height: 1.6;
+}
+
+.community-cta {
+    display: flex;
+    justify-content: center;
+    gap: var(--spacing-md);
+    flex-wrap: wrap;
+}
+
+.btn-discord,
+.btn-telegram {
+    padding: 0.8rem 1.5rem;
+    border-radius: var(--radius-full);
+    font-weight: 600;
+    color: white;
+    transition: transform 0.2s;
+}
+
+.btn-discord {
+    background-color: #5865F2;
+}
+
+.btn-telegram {
+    background-color: #0088cc;
+}
+
+.btn-discord:hover,
+.btn-telegram:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+}
